@@ -4,6 +4,8 @@ Build your next startup for **FREE** with services ranging from website design, 
 
 ## 👉 This list is updated every week
 
+- [StartupPerks](https://startupperks.co) - Verified directory of 3,156+ startup credits, cloud/AI grants, and free tiers for early-stage startups ([open 2027 CSV/JSON dataset](https://github.com/founden-bot/startup-credits-2027-dataset)).
+
 - Share this with as many people as you can
 
 ### ⏲ Last Updated Dec 12, 2026
